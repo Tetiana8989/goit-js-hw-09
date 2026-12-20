@@ -85,11 +85,11 @@ const markup = images
     )
     .join('');
 
-    // вся розмітка за раз
-    gallery.insertAdjacentHTML('beforeend', markup);
+// вся розмітка за раз
+gallery.insertAdjacentHTML('beforeend', markup);
 
-    //клік по картинці — відкриваємо модальне вікно
-   
-    Glightbox({
-        selector: '.gallery-link',
-    });
+// ініціалізація бібліотеки
+const lightbox = GLightbox({
+  selector: '.gallery-link',
+  loop: true,
+});
