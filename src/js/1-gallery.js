@@ -73,25 +73,23 @@ const gallery = document.querySelector(".gallery");
 // розмітка
 const markup = images
     .map(
-        ({ preview, original, description }) =>
-        `<li class="gallery-item">
-    <a class="gallery-link" href="${image.original}">
+        ({ preview, original, description }) => `<li class="gallery-item">
+       <a class="gallery-link" href="${original}" data-description="${description}">
       <img
         class="gallery-image"
-        src="${image.preview}"
-        data-source="${image.original}"
-        alt="${image.description}"
+        src="${preview}"
+        alt="${description}"
       />
     </a>
   </li>`
     )
-    .join("");
+    .join('');
 
     // вся розмітка за раз
-    gallery.insertAdjacentHTML("beforeend", markup);
+    gallery.insertAdjacentHTML('beforeend', markup);
 
     //клік по картинці — відкриваємо модальне вікно
    
     Glightbox({
-        selector: `.gallery-link`,
+        selector: '.gallery-link',
     });
