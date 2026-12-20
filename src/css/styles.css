@@ -8,3 +8,34 @@ body {
   margin: 0;
   font-family: system-ui, sans-serif;
 }
+.gallery{
+  list-style: none;
+  margin: 0 auto;
+  padding: 24px 0;
+  width: 1128px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.gallery-item {
+  width: 360px;
+  height: 200px;
+}
+
+.gallery-link {
+  display: block;
+  height: 100%;
+}
+
+.gallery-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 250ms;
+}
+
+.gallery-image:hover {
+  transform: scale(1.04);
+}
