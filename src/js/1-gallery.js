@@ -1,5 +1,5 @@
-import Glightbox from `glightbox`;
-import "glightbox/dist/css/glightbox.min.css"
+import Glightbox from 'glightbox';
+import 'glightbox/dist/css/glightbox.min.css';
 
 const images = [
      {
